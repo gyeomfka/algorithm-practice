@@ -1,0 +1,7 @@
+a = int(input())
+b = int(input())
+c, d, e = map(int, str(b))
+print(e*a)
+print(d*a)
+print(c*a)
+print(a*b)
